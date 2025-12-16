@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zyklus-Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Dein Zyklus</h1>
+    </header>
+
+    <div id="calendar-view">
+
+        <div id="calendar-header">
+            <button id="prev-month"> &lt; </button>
+            <h2 id="current-month"></h2>
+            <button id="next-month"> &gt; </button>
+        </div>
+
+        <div id="calendar-grid">
+        </div>
+
+        <div id="bottom-controls">
+            <button id="clear-data-button">Daten löschen</button>
+            <button id="today-button">Heute</button>
+        </div>
+    </div>
+
+    <div id="dataModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3><span id="modal-date"></span></h3>
+
+            <div class="input-group">
+                <label for="period-flow">Blutung:</label>
+                <select id="period-flow">
+                    <option value="">Keine Blutung</option>
+                    <option value="spotting">Schmierblutung</option>
+                    <option value="light">Schwach</option>
+                    <option value="medium">Mittel</option>
+                    <option value="heavy">Stark</option>
+                    <option value="end">Ende der Blutung</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="libido">Libido:</label>
+                <select id="libido">
+                    <option value="">Kein Eintrag</option>
+                    <option value="1">1 - Finger weg - gar kein Bock!</option>
+                    <option value="2">2 - Keine Lust...</option>
+                    <option value="3">3 - Neutral.</option>
+                    <option value="4">4 - Ich wäre dabei!</option>
+                    <option value="5">5 - Ich will genommen werden!</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="energy">Energie:</label>
+                <select id="energy">
+                    <option value="">Kein Eintrag</option>
+                    <option value="1">1 - Keine Energie...</option>
+                    <option value="2">2 - Müüüde.</option>
+                    <option value="3">3 - Neutral.</option>
+                    <option value="4">4 - Ich bin motiviert!</option>
+                    <option value="5">5 - Let's go!</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="mood">Stimmung:</label>
+                <select id="mood">
+                    <option value="">Kein Eintrag</option>
+                    <option value="happy">Glücklich!</option>
+                    <option value="sad">Traurig...</option>
+                    <option value="stressed">Gestresst.</option>
+                    <option value="irritated">Gereizt!</option>
+                    <option value="calm">Entspannt.</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="sleep">Schlafqualität:</label>
+                <select id="sleep">
+                    <option value="">Kein Eintrag</option>
+                    <option value="Schlecht">Schlecht.</option>
+                    <option value="Okay">Okay.</option>
+                    <option value="Gut">Gut.</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="note">Notizen:</label>
+                <textarea id="note" rows="3" placeholder="Z. B. körperliche Symptome, Medikamente..."></textarea>
+            </div>
+
+            <button id="save-data">Speichern</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
